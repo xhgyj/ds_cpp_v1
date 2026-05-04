@@ -25,6 +25,20 @@ cmake --build build -j
 ctest --test-dir build --output-on-failure
 ```
 
+## One-Command Environment Setup (WSL Ubuntu 22.04)
+
+Use the setup script to install dependencies and validate the toolchain/build:
+
+```bash
+bash scripts/setup_env.sh
+```
+
+Notes:
+
+- The script uses `sudo` for `apt-get update/install`.
+- Internet access is required (system packages + googletest download via CMake FetchContent).
+- It runs configure, build, and tests automatically after installation.
+
 Module test filtering example:
 
 ```bash
